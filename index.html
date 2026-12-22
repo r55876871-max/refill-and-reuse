@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover refill-friendly and plastic-free shops in Chabahil, Kathmandu. Shop sustainably with Refill & Reuse.">
+    <title>Refill & Reuse | Sustainable Shopping in Chabahil</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">♻</span>
+                <span>Refill<span class="logo-highlight">&</span>Reuse</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#shops">Explore Shops</a></li>
+                <li><a href="#impact">Our Impact</a></li>
+            </ul>
+
+            <a href="#add-shop" class="nav-button">Add a Shop +</a>
+
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content container">
+
+            <div class="hero-text">
+
+                <span class="eyebrow">SDG 12 · RESPONSIBLE CONSUMPTION</span>
+
+                <h1>
+                    Small Choices.<br>
+                    <span>Big Changes.</span>
+                </h1>
+
+                <p>
+                    Discover refill-friendly and plastic-free shops around
+                    Chabahil. Make everyday shopping better for you and
+                    the planet.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#shops" class="primary-button">Explore Shops →</a>
+                    <a href="#about" class="secondary-button">Learn More</a>
+                </div>
+
+                <div class="hero-location">
+                    <span>📍</span>
+                    <span>Chabahil, Kathmandu, Nepal</span>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=900"
+                     alt="Green sustainable environment">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="stats-section" id="impact">
+        <div class="container stats-grid">
+
+            <div class="stat-card">
+                <span class="stat-icon">🏪</span>
+                <h2 id="totalShops">0</h2>
+                <p>Listed Shops</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">♻️</span>
+                <h2 id="refillShops">0</h2>
+                <p>Refill-Friendly Shops</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🌱</span>
+                <h2 id="plasticFreeShops">0</h2>
+                <p>Plastic-Free Options</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">📍</span>
+                <h2>1</h2>
+                <p>Local Area</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about-section section-padding" id="about">
+        <div class="container about-grid">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=900"
+                     alt="Recycling and responsible waste management">
+            </div>
+
+            <div class="about-content">
+
+                <span class="eyebrow">ABOUT OUR PROJECT</span>
+
+                <h2>Make Sustainable Shopping a Daily Habit.</h2>
+
+                <p>
+                    Refill & Reuse is a community-focused initiative
+                    designed to help people discover shops that support
+                    responsible consumption in Chabahil.
+                </p>
+
+                <p>
+                    By choosing reusable containers, refill products
+                    and alternatives to single-use plastic, we can
+                    encourage a cleaner and more sustainable community.
+                </p>
+
+                <a href="#shops" class="text-link">Discover Local Shops →</a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="shops-section section-padding" id="shops">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE YOUR NEIGHBOURHOOD</span>
+                <h2>Discover Sustainable Shops</h2>
+                <p>Find local shops and make more responsible shopping choices.</p>
+            </div>
+
+            <div class="shop-controls">
+
+                <input type="text"
+                       id="searchInput"
+                       placeholder="Search shops by name or location...">
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="grocery">Grocery</option>
+                    <option value="refill">Refill Store</option>
+                    <option value="organic">Organic Store</option>
+                    <option value="household">Household Products</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="default">Default Order</option>
+                    <option value="name">Name: A to Z</option>
+                    <option value="rating">Rating: High to Low</option>
+                </select>
+
+            </div>
+
+            <div class="shop-grid" id="shopContainer"></div>
+
+            <p class="no-results" id="noResults">
+                No shops found. Try another search.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="add-shop-section section-padding" id="add-shop">
+
+        <div class="container add-shop-container">
+
+            <div class="add-shop-content">
+
+                <span class="eyebrow">GROW OUR COMMUNITY</span>
+
+                <h2>Know a Sustainable Shop?</h2>
+
+                <p>
+                    Help others discover responsible shopping options.
+                    Share information about a local shop in Chabahil.
+                </p>
+
+            </div>
+
+            <form id="shopForm" class="shop-form">
+
+                <div class="form-group">
+                    <label for="shopName">Shop Name</label>
+                    <input type="text" id="shopName" placeholder="Enter shop name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="shopLocation">Shop Location</label>
+                    <input type="text" id="shopLocation" placeholder="Enter location" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="shopCategory">Category</label>
+                    <select id="shopCategory" required>
+                        <option value="">Select category</option>
+                        <option value="grocery">Grocery</option>
+                        <option value="refill">Refill Store</option>
+                        <option value="organic">Organic Store</option>
+                        <option value="household">Household Products</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="shopRefill">Refill Available?</label>
+                    <select id="shopRefill" required>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="shopPlastic">Plastic-Free Options?</label>
+                    <select id="shopPlastic" required>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="primary-button form-button">
+                    Submit Shop Information →
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="favourites-section section-padding" id="favourites">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">YOUR SAVED PLACES</span>
+                <h2>Favourite Shops ❤️</h2>
+                <p>Keep track of the shops you want to visit.</p>
+            </div>
+
+            <div class="shop-grid" id="favouriteContainer"></div>
+
+            <p id="emptyFavourites">
+                You haven't saved any favourite shops yet.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="footer-logo">♻ Refill & Reuse</a>
+                <p>Shop Smart. Refill More. Waste Less.</p>
+                <p>Promoting responsible consumption in Chabahil, Kathmandu.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#shops">Explore Shops</a>
+                <a href="#add-shop">Add a Shop</a>
+            </div>
+
+            <div class="footer-sdg">
+                <h3>Our Goal</h3>
+                <p>Supporting United Nations Sustainable Development Goal 12.</p>
+                <span class="sdg-number">SDG 12</span>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Refill & Reuse – Chabahil. Educational Project.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
